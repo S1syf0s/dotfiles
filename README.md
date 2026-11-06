@@ -1,8 +1,8 @@
--- Arch Linux configuration files --
+# Arch Linux configuration files 
 
--- Nvim
--- i3
--- Zathura
--- Alacritty --
+## - Nvim
+## - i3
+## - Zathura
+## - Alacritty
 
 
